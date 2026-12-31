@@ -1,0 +1,8 @@
+*.tgz
+.DS_Store
+.env*
+/.astro/
+/coverage/
+/dist/
+/work/
+node_modules/

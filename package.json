@@ -1,0 +1,23 @@
+{
+  "name": "ezstats-wordpress-to-astro",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo:broken": "node bin/migrate.mjs demo --case broken",
+    "demo:fixed": "node bin/migrate.mjs demo --case fixed"
+  },
+  "dependencies": {
+    "parse5": "8.1.1",
+    "saxes": "6.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ezStats-io/wordpress-to-astro.git"
+  }
+}
